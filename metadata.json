@@ -1,0 +1,6 @@
+{
+  "name": "모던 두더지 잡기",
+  "description": "단일 index.html로 즐기는 10초 타임어택 두더지 잡기 보드게임. 0.8초마다 등장하는 두더지를 잡고 닉네임별 Top 3 랭킹을 기록하세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
